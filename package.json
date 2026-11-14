@@ -10,12 +10,12 @@
     "postinstall": "nuxt prepare"
   },
   "patchedDependencies": {
-    "nuxt@4.5.0": "patches/nuxt@4.5.0.patch"
+    "nuxt@4.6.4": "patches/nuxt@4.6.4.patch"
   },
   "dependencies": {
     "@mdi/js": "^7.4.47",
-    "nuxt": "^4.5.0",
-    "vue": "^3.5.40",
-    "vue-router": "^5.2.0"
+    "nuxt": "^4.6.4",
+    "vue": "^3.5.45",
+    "vue-router": "^5.5.1"
   }
 }
