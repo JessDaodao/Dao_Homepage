@@ -50,9 +50,15 @@ function isImg(bg) {
 
 const projects = [
   {
-    name: 'CSBC 官方网站（开发站）',
+    name: 'ElementsPanel',
+    desc: '一款基于 MCSManager 的游戏面板',
+    url: 'https://elementspanel.top/',
+    background: '/projects/elementspanel.webp',
+  },
+  {
+    name: 'CSBC 官方网站',
     desc: 'CSBC 华南马聚官网',
-    url: 'https://csbc-web.csituka.top/',
+    url: 'https://csbronycarnival.com/',
     background: '/projects/csbc.webp',
   },
   {
