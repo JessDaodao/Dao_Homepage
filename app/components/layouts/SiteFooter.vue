@@ -18,6 +18,7 @@ const year = new Date().getFullYear()
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 0 8px;
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(8px);
@@ -41,9 +42,8 @@ const year = new Date().getFullYear()
 
 .footer-text {
   font-size: 11px;
-  margin-left: 8px;
-  margin-right: 8px;
-  margin-bottom: 3px;
+  line-height: 1;
+  transform: translateY(1px);
   color: rgba(255, 255, 255, 0.7);
 }
 </style>
