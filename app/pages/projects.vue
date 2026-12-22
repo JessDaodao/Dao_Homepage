@@ -52,13 +52,19 @@ const projects = [
   {
     name: 'ElementsPanel',
     desc: '一款基于 MCSManager 的游戏面板',
-    url: 'https://elementspanel.top/',
+    url: 'https://elementspanel.top',
     background: '/projects/elementspanel.webp',
+  },
+  {
+    name: 'Magical Land',
+    desc: ' Minecraft 模组，让玩家变小马',
+    url: 'https://github.com/Elysian-Herd-Studio/Magical-Land',
+    background: '/projects/magicalland.webp',
   },
   {
     name: 'CSBC 官方网站',
     desc: 'CSBC 华南马聚官网',
-    url: 'https://csbronycarnival.com/',
+    url: 'https://github.com/CSBronyCarnival/CSBC_Web',
     background: '/projects/csbc.webp',
   },
   {
